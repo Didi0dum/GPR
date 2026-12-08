@@ -7002,6 +7002,12 @@
 		(uuid "363e46ff-ef7c-4609-9995-daa75716df10")
 	)
 	(junction
+		(at 227.33 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "369ab4e4-f5c3-4a32-ac60-e547cd9e467e")
+	)
+	(junction
 		(at 466.09 241.3)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7150,6 +7156,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "598a57c1-35d1-4b08-9f20-61fa8d135bfe")
+	)
+	(junction
+		(at 34.29 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d07681c-a6e8-4a23-b0f1-ded6b202bb52")
 	)
 	(junction
 		(at 68.58 331.47)
@@ -7308,10 +7320,22 @@
 		(uuid "90baae64-0985-472d-9a56-975f63bca958")
 	)
 	(junction
+		(at 337.82 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "90f58e38-dceb-45af-a7a6-99b5ed5f6270")
+	)
+	(junction
 		(at 327.66 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "93559ea2-9b06-4a34-90d5-b9ab26d48152")
+	)
+	(junction
+		(at 27.94 162.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "943e6229-83a3-432b-9884-86549789fd91")
 	)
 	(junction
 		(at 208.28 54.61)
@@ -7923,6 +7947,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 137.16) (xy 27.94 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "126af4ad-121e-4776-bcdb-d6e50f0a8970")
+	)
+	(wire
+		(pts
 			(xy 450.85 224.79) (xy 450.85 213.36)
 		)
 		(stroke
@@ -8443,7 +8477,7 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 137.16) (xy 254 137.16)
+			(xy 257.81 137.16) (xy 256.54 137.16)
 		)
 		(stroke
 			(width 0)
@@ -8853,6 +8887,16 @@
 	)
 	(wire
 		(pts
+			(xy 34.29 137.16) (xy 48.26 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b5c611a-f8d5-4e50-aee1-9497fbb616fa")
+	)
+	(wire
+		(pts
 			(xy 547.37 149.86) (xy 549.91 149.86)
 		)
 		(stroke
@@ -8880,6 +8924,16 @@
 			(type default)
 		)
 		(uuid "4dc9c677-af3b-4b71-afd6-2081c2ffd698")
+	)
+	(wire
+		(pts
+			(xy 27.94 168.91) (xy 33.02 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e19cc4a-cc7c-48f8-8c7b-486ccdaa405a")
 	)
 	(wire
 		(pts
@@ -9373,6 +9427,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 162.56) (xy 27.94 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d6ecdc4-f723-41d1-a118-3f4491bd956c")
+	)
+	(wire
+		(pts
 			(xy 328.93 137.16) (xy 337.82 137.16)
 		)
 		(stroke
@@ -9410,6 +9474,16 @@
 			(type default)
 		)
 		(uuid "6ebebe0d-84cf-4013-bdd8-776205360ef8")
+	)
+	(wire
+		(pts
+			(xy 55.88 127) (xy 57.15 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fe93229-c9d9-49f2-ade3-c4c38a390a51")
 	)
 	(wire
 		(pts
@@ -9603,16 +9677,6 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 137.16) (xy 48.26 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7bb9df77-e890-41e9-80b4-76a97581e6d4")
-	)
-	(wire
-		(pts
 			(xy 172.72 137.16) (xy 182.88 137.16)
 		)
 		(stroke
@@ -9673,7 +9737,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 137.16) (xy 226.06 137.16)
+			(xy 218.44 137.16) (xy 227.33 137.16)
 		)
 		(stroke
 			(width 0)
@@ -9933,6 +9997,26 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 137.16) (xy 34.29 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "902ae9e1-4477-44a9-9b82-175ade7e56d5")
+	)
+	(wire
+		(pts
+			(xy 337.82 137.16) (xy 339.09 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91454100-bbcf-4ef0-b85c-21d37cb55858")
+	)
+	(wire
+		(pts
 			(xy 519.43 58.42) (xy 515.62 58.42)
 		)
 		(stroke
@@ -10083,7 +10167,7 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 137.16) (xy 365.76 137.16)
+			(xy 369.57 137.16) (xy 367.03 137.16)
 		)
 		(stroke
 			(width 0)
@@ -10953,7 +11037,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 144.78) (xy 40.64 144.78)
+			(xy 27.94 144.78) (xy 40.64 144.78)
 		)
 		(stroke
 			(width 0)
@@ -11403,6 +11487,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 137.16) (xy 228.6 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fafd4622-f8a2-4953-81c9-511bfce76416")
+	)
+	(wire
+		(pts
 			(xy 279.4 232.41) (xy 294.64 232.41)
 		)
 		(stroke
@@ -11493,7 +11587,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 144.78) (xy 33.02 168.91)
+			(xy 27.94 144.78) (xy 27.94 162.56)
 		)
 		(stroke
 			(width 0)
@@ -13675,7 +13769,7 @@
 	)
 	(symbol
 		(lib_id "BLM18EG331TZ1D:BLM18EG331TZ1D")
-		(at 241.3 137.16 0)
+		(at 243.84 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13686,7 +13780,7 @@
 		(fields_autoplaced yes)
 		(uuid "111b5cc4-bfa8-40b8-b9a0-4c35598043e2")
 		(property "Reference" "FL3"
-			(at 240.03 130.81 0)
+			(at 242.57 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13696,7 +13790,7 @@
 			)
 		)
 		(property "Value" "BLM18EG331TZ1D"
-			(at 240.03 133.35 0)
+			(at 242.57 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13706,7 +13800,7 @@
 			)
 		)
 		(property "Footprint" "GPR_Radar_Footprints:BEADC1608X65N"
-			(at 241.3 137.16 0)
+			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13718,7 +13812,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 137.16 0)
+			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13729,7 +13823,7 @@
 			)
 		)
 		(property "Description" "Ferrite Bead"
-			(at 241.3 137.16 0)
+			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13741,7 +13835,7 @@
 			)
 		)
 		(property "DigiKey_Part_Number" "490-BLM18EG331TZ1DTR-ND"
-			(at 241.3 137.16 0)
+			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13753,7 +13847,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/BLM18EG331TZ1D/Murata/view-part/?ref=snap"
-			(at 241.3 137.16 0)
+			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13765,7 +13859,7 @@
 			)
 		)
 		(property "MF" "Murata"
-			(at 241.3 137.16 0)
+			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13777,7 +13871,7 @@
 			)
 		)
 		(property "Package" "1608 Murata"
-			(at 241.3 137.16 0)
+			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13789,7 +13883,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/BLM18EG331TZ1D/Murata/view-part/?ref=eda"
-			(at 241.3 137.16 0)
+			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13801,7 +13895,7 @@
 			)
 		)
 		(property "MP" "BLM18EG331TZ1D"
-			(at 241.3 137.16 0)
+			(at 243.84 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15008,6 +15102,84 @@
 			(project "receiver"
 				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
 					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 34.29 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ba1a947-e9cf-449e-8314-19735e998116")
+		(property "Reference" "#FLG07"
+			(at 34.29 135.255 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 34.29 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 34.29 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15031054-dded-4c6b-a18a-7f80a88c1ad3")
+		)
+		(instances
+			(project "receiver"
+				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)
@@ -21399,7 +21571,7 @@
 	)
 	(symbol
 		(lib_id "BLM18EG331TZ1D:BLM18EG331TZ1D")
-		(at 353.06 137.16 0)
+		(at 354.33 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21410,7 +21582,7 @@
 		(fields_autoplaced yes)
 		(uuid "5d821db1-14d2-4d9c-bd22-b3f0a6850ae9")
 		(property "Reference" "FL4"
-			(at 351.79 130.81 0)
+			(at 353.06 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21420,7 +21592,7 @@
 			)
 		)
 		(property "Value" "BLM18EG331TZ1D"
-			(at 351.79 133.35 0)
+			(at 353.06 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21430,7 +21602,7 @@
 			)
 		)
 		(property "Footprint" "GPR_Radar_Footprints:BEADC1608X65N"
-			(at 353.06 137.16 0)
+			(at 354.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21442,7 +21614,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 353.06 137.16 0)
+			(at 354.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21453,7 +21625,7 @@
 			)
 		)
 		(property "Description" "Ferrite Bead"
-			(at 353.06 137.16 0)
+			(at 354.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21465,7 +21637,7 @@
 			)
 		)
 		(property "DigiKey_Part_Number" "490-BLM18EG331TZ1DTR-ND"
-			(at 353.06 137.16 0)
+			(at 354.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21477,7 +21649,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/BLM18EG331TZ1D/Murata/view-part/?ref=snap"
-			(at 353.06 137.16 0)
+			(at 354.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21489,7 +21661,7 @@
 			)
 		)
 		(property "MF" "Murata"
-			(at 353.06 137.16 0)
+			(at 354.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21501,7 +21673,7 @@
 			)
 		)
 		(property "Package" "1608 Murata"
-			(at 353.06 137.16 0)
+			(at 354.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21513,7 +21685,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/BLM18EG331TZ1D/Murata/view-part/?ref=eda"
-			(at 353.06 137.16 0)
+			(at 354.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21525,7 +21697,7 @@
 			)
 		)
 		(property "MP" "BLM18EG331TZ1D"
-			(at 353.06 137.16 0)
+			(at 354.33 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22063,10 +22235,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "611817ef-6c53-4747-abab-dd1b92935fa2")
 		(property "Reference" "FL2"
-			(at 46.99 162.56 0)
+			(at 46.736 175.514 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22076,7 +22247,7 @@
 			)
 		)
 		(property "Value" "BLM18EG331TZ1D"
-			(at 46.99 165.1 0)
+			(at 46.99 172.974 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23634,84 +23805,6 @@
 			(project "receiver"
 				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
 					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 33.02 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "72a4154d-b152-475d-80c7-307854646f6a")
-		(property "Reference" "#PWR022"
-			(at 33.02 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "+5V_MIX"
-			(at 29.718 132.588 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 33.02 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "69a3cd67-1a6b-49a7-80cc-0837780f2c9e")
-		)
-		(instances
-			(project "receiver"
-				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
-					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -27406,6 +27499,159 @@
 		)
 	)
 	(symbol
+		(lib_id "BLM18EG331TZ1D:BLM18EG331TZ1D")
+		(at 43.18 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "93f87e84-edea-4972-8290-91e105d15355")
+		(property "Reference" "FL7"
+			(at 41.656 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BLM18EG331TZ1D"
+			(at 42.164 120.396 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "GPR_Radar_Footprints:BEADC1608X65N"
+			(at 43.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ferrite Bead"
+			(at 43.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DigiKey_Part_Number" "490-BLM18EG331TZ1DTR-ND"
+			(at 43.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/BLM18EG331TZ1D/Murata/view-part/?ref=snap"
+			(at 43.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 43.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "1608 Murata"
+			(at 43.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/BLM18EG331TZ1D/Murata/view-part/?ref=eda"
+			(at 43.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "BLM18EG331TZ1D"
+			(at 43.18 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "047b8819-2f5b-413d-9639-d5587d1d922a")
+		)
+		(pin "1"
+			(uuid "8fbc169c-a0fd-4984-8dbf-036c0fd264bd")
+		)
+		(instances
+			(project "receiver"
+				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
+					(reference "FL7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 137.16 54.61 270)
 		(unit 1)
@@ -27964,7 +28210,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 255.27 137.16 0)
+		(at 257.81 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27974,7 +28220,7 @@
 		(dnp no)
 		(uuid "98859ae8-63ea-48a3-9ec9-116a46667b7b")
 		(property "Reference" "#PWR0102"
-			(at 255.27 140.97 0)
+			(at 257.81 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27985,7 +28231,7 @@
 			)
 		)
 		(property "Value" "+5V_MIX"
-			(at 251.968 132.588 0)
+			(at 254.508 132.588 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27996,7 +28242,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 255.27 137.16 0)
+			(at 257.81 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28007,7 +28253,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 255.27 137.16 0)
+			(at 257.81 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28018,7 +28264,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 255.27 137.16 0)
+			(at 257.81 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29787,6 +30033,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 57.15 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af4f945b-3995-41cd-9dcc-d29116eb9fea")
+		(property "Reference" "#PWR022"
+			(at 57.15 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "+5V_MIX"
+			(at 53.848 122.428 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 57.15 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 57.15 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc89d9c9-3b97-4274-90a2-5fced087a782")
+		)
+		(instances
+			(project "receiver"
+				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 500.38 171.45 0)
 		(unit 1)
@@ -30976,6 +31300,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 337.82 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c47e5450-1169-49ba-a3ef-d74d2efe134f")
+		(property "Reference" "#FLG06"
+			(at 337.82 135.255 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 337.82 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 337.82 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 337.82 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be11828c-1500-4740-ac3c-09d538a961de")
+		)
+		(instances
+			(project "receiver"
+				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
+					(reference "#FLG06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 236.22 33.02 270)
 		(unit 1)
@@ -31235,7 +31637,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 368.3 137.16 0)
+		(at 369.57 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -31245,7 +31647,7 @@
 		(dnp no)
 		(uuid "c7f73c47-8036-4361-b8d4-7a3a0226425f")
 		(property "Reference" "#PWR090"
-			(at 368.3 140.97 0)
+			(at 369.57 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31256,7 +31658,7 @@
 			)
 		)
 		(property "Value" "+5V_MIX"
-			(at 364.998 132.588 0)
+			(at 366.268 132.588 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31267,7 +31669,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 368.3 137.16 0)
+			(at 369.57 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31278,7 +31680,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.3 137.16 0)
+			(at 369.57 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31289,7 +31691,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 368.3 137.16 0)
+			(at 369.57 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35030,6 +35432,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 27.94 162.56 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f2980a0e-9d4d-4767-91e1-aa8f3005aae4")
+		(property "Reference" "#FLG03"
+			(at 29.845 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 31.75 162.5599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 27.94 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 27.94 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 27.94 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc1a79c6-5e4d-4d77-8a52-8660a90144f9")
+		)
+		(instances
+			(project "receiver"
+				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 508 227.33 180)
 		(unit 1)
@@ -35658,6 +36139,84 @@
 			(project "receiver"
 				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 227.33 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f79ba368-58ae-4679-bd50-757b53ac96a5")
+		(property "Reference" "#FLG04"
+			(at 227.33 135.255 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 227.33 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 227.33 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 227.33 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 227.33 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3448e25b-108c-41fd-b0e7-036b049c4e21")
+		)
+		(instances
+			(project "receiver"
+				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
