@@ -7188,12 +7188,6 @@
 		(uuid "63add5b0-bce4-455a-873c-fee43b6e38c4")
 	)
 	(junction
-		(at 273.05 31.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "65b34e21-4264-4d17-9d39-20765bb9348e")
-	)
-	(junction
 		(at 405.13 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7408,6 +7402,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aea3b9be-fce8-4c0e-834d-1cbc3b95117e")
+	)
+	(junction
+		(at 273.05 31.75)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b18c898a-93b6-44f7-9269-f0afa899b874")
 	)
 	(junction
 		(at 533.4 129.54)
@@ -8737,6 +8737,16 @@
 	)
 	(wire
 		(pts
+			(xy 273.05 26.67) (xy 273.05 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42238d38-7ba0-4bf1-9132-f46bb5c9b6dd")
+	)
+	(wire
+		(pts
 			(xy 176.53 293.37) (xy 191.77 293.37)
 		)
 		(stroke
@@ -9054,16 +9064,6 @@
 			(type default)
 		)
 		(uuid "55ab8187-7582-498d-b7cc-11faf203d320")
-	)
-	(wire
-		(pts
-			(xy 273.05 25.4) (xy 273.05 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "561a02f3-cb5d-406a-87be-cf1b29ccf705")
 	)
 	(wire
 		(pts
@@ -9484,6 +9484,16 @@
 			(type default)
 		)
 		(uuid "6fe93229-c9d9-49f2-ade3-c4c38a390a51")
+	)
+	(wire
+		(pts
+			(xy 238.76 26.67) (xy 245.11 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70cefa3a-ef74-4be9-b6af-320d7b9ceaeb")
 	)
 	(wire
 		(pts
@@ -18733,6 +18743,159 @@
 		)
 	)
 	(symbol
+		(lib_id "BLM18EG331TZ1D:BLM18EG331TZ1D")
+		(at 257.81 26.67 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3a8b5a57-eac9-4830-91dc-ea87fefca922")
+		(property "Reference" "FL8"
+			(at 259.334 20.066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BLM18EG331TZ1D"
+			(at 259.08 22.606 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "GPR_Radar_Footprints:BEADC1608X65N"
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ferrite Bead"
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DigiKey_Part_Number" "490-BLM18EG331TZ1DTR-ND"
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SnapEDA_Link" "https://www.snapeda.com/parts/BLM18EG331TZ1D/Murata/view-part/?ref=snap"
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MF" "Murata"
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "1608 Murata"
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Check_prices" "https://www.snapeda.com/parts/BLM18EG331TZ1D/Murata/view-part/?ref=eda"
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MP" "BLM18EG331TZ1D"
+			(at 257.81 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "831946b0-d53f-4764-818a-3ed8585364cd")
+		)
+		(pin "1"
+			(uuid "4117e301-d8f3-41e9-acc5-7d6b92666f47")
+		)
+		(instances
+			(project "receiver"
+				(path "/8282c2e1-1b41-4681-aac9-8165c3f044f2"
+					(reference "FL8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 154.94 236.22 0)
 		(unit 1)
@@ -22956,7 +23119,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 273.05 25.4 0)
+		(at 238.76 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22967,7 +23130,7 @@
 		(fields_autoplaced yes)
 		(uuid "6b9f31ea-15e9-452f-a6b5-8cac4484ae69")
 		(property "Reference" "#PWR013"
-			(at 273.05 29.21 0)
+			(at 238.76 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22978,7 +23141,7 @@
 			)
 		)
 		(property "Value" "+5V_LNA"
-			(at 273.05 20.32 0)
+			(at 238.76 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22988,7 +23151,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 273.05 25.4 0)
+			(at 238.76 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22999,7 +23162,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 273.05 25.4 0)
+			(at 238.76 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23010,7 +23173,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 273.05 25.4 0)
+			(at 238.76 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
