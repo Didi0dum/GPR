@@ -8,3 +8,18 @@ fp-info-cache
 *.bak
 *-bak
 .DS_Store
+
+# LaTeX build output
+docs/build/
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.xdv
