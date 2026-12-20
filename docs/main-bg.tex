@@ -1,0 +1,74 @@
+\documentclass[12pt]{report}
+\usepackage{fontspec}
+\setmainfont{Liberation Serif}
+\usepackage{polyglossia}
+\setmainlanguage{bulgarian}
+\usepackage{titlesec}
+\usepackage{amsmath}
+\usepackage{hyperref}
+\titleformat{\chapter}[hang]
+  {\Huge\bfseries}
+  {\chaptername\ \thechapter :}
+  {20pt}
+  {}
+\usepackage{graphicx}
+\usepackage[margin=2.5cm]{geometry} % wider usable text area than report's cramped default
+\graphicspath{{images/}}
+\begin{document}
+\begin{titlepage}
+\begin{center}
+\vspace*{-1.4cm} % pull the whole block up toward the top of the page
+
+% --- Logo + header, side by side ---
+\noindent
+\begin{minipage}[c]{0.15\textwidth}
+\includegraphics[width=2.3cm]{elsys-logo}
+\end{minipage}%
+\begin{minipage}[c]{0.83\textwidth}
+\centering
+{\large\bfseries ТЕХНОЛОГИЧНО УЧИЛИЩЕ ЕЛЕКТРОННИ СИСТЕМИ}\\[0.2cm]
+{\large\bfseries към ТЕХНИЧЕСКИ УНИВЕРСИТЕТ -- СОФИЯ}
+\end{minipage}
+
+\vfill
+
+% --- Main title ---
+{\huge\bfseries ДИПЛОМНА РАБОТА}
+
+\vfill
+
+{\fontsize{14pt}{19pt}\selectfont по професия код XXXXXX „Системно Програмиране“ \\[0.2cm]
+специалност код XXXXXXX „XXXXXXXXX“}
+
+\vfill
+
+{\fontsize{14pt}{19pt}\selectfont Тема: Проектиране и разработване на FMCW георадар \\
+за археологически изследвания}
+
+\vfill
+
+\begin{minipage}{0.45\textwidth}
+\centering
+{\fontsize{14pt}{19pt}\selectfont\bfseries Дипломант:}\\[0.3cm]
+{\fontsize{14pt}{19pt}\selectfont\textit{Диляна Василева}}
+\end{minipage}
+\hfill
+\begin{minipage}{0.45\textwidth}
+\centering
+{\fontsize{14pt}{19pt}\selectfont\bfseries Дипломен ръководител:}\\[0.3cm]
+{\fontsize{14pt}{19pt}\selectfont\textit{Кирил Алексиев}}
+\end{minipage}
+
+\vfill
+
+{\bfseries СОФИЯ}\\[0.3cm]
+{\bfseries 2 0 2 7}
+
+\end{center}
+\end{titlepage}
+
+\input{chapters/bg/introduction}
+\input{chapters/bg/theoretical-background}
+
+
+\end{document}
