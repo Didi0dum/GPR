@@ -6,20 +6,24 @@
 \usepackage{titlesec}
 \usepackage{amsmath}
 \usepackage{hyperref}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
 \titleformat{\chapter}[hang]
   {\Huge\bfseries}
   {\chaptername\ \thechapter :}
   {20pt}
   {}
 \usepackage{graphicx}
-\usepackage[margin=2.5cm]{geometry} % wider usable text area than report's cramped default
+\usepackage[margin=2.5cm]{geometry} 
+\newcounter{req}
+\newcommand{\req}[1]{\leavevmode\refstepcounter{req}\label{#1}\thereq}
 \graphicspath{{images/}}
 \begin{document}
 \begin{titlepage}
 \begin{center}
-\vspace*{-1.4cm} % pull the whole block up toward the top of the page
+\vspace*{-1.4cm}
 
-% --- Logo + header, side by side ---
 \noindent
 \begin{minipage}[c]{0.15\textwidth}
 \includegraphics[width=2.3cm]{elsys-logo}
@@ -67,9 +71,12 @@
 \end{center}
 \end{titlepage}
 
-\input{chapters/bg/introduction}
-\input{chapters/bg/theoretical-background}
+\input{chapters/bg/introduction.tex}
+\input{chapters/bg/theoretical-background.tex}
+\input{chapters/bg/requirements.tex}
 \input{chapters/bg/system-design-and-component-selection.tex}
+\input{chapters/bg/implementation.tex}
+\input{chapters/bg/testing-and-validation.tex}
 
 
 \end{document}
