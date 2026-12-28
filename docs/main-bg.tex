@@ -9,6 +9,10 @@
 \usepackage{longtable}
 \usepackage{booktabs}
 \usepackage{array}
+\usepackage[backend=biber,style=ieee]{biblatex}
+\setmonofont{Liberation Mono}
+\newfontfamily\cyrillicfonttt{Liberation Mono}
+\addbibresource{references.bib}
 \titleformat{\chapter}[hang]
   {\Huge\bfseries}
   {\chaptername\ \thechapter :}
@@ -36,7 +40,6 @@
 
 \vfill
 
-% --- Main title ---
 {\huge\bfseries ДИПЛОМНА РАБОТА}
 
 \vfill
@@ -77,6 +80,7 @@
 \input{chapters/bg/system-design-and-component-selection.tex}
 \input{chapters/bg/implementation.tex}
 \input{chapters/bg/testing-and-validation.tex}
+\input{chapters/bg/references.tex}
 
 
 \end{document}
