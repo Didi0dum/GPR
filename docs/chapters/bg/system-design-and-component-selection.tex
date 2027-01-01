@@ -204,7 +204,7 @@ VCO-то трябва да може да покрие честотния диа�
         \midrule
         +5V\_LNA & QPL9058TR7 \cite[с.~2]{zotero-item-119} & 1 & 74 & 54 & 5 & 370 & 270 \\
         \midrule
-        +3V3 & THS4551 (без сигнал) \cite[с.~11]{zotero-item-126} & 2 & 2.8 & 2.6 & 3.24 & 9.1 & 8.4 \\
+        +3V3 & THS4551 (без сигнал) \cite[с.~11]{zotero-item-126} & 2 & 2.8 & 2.6 & 3.3 & 9.1 & 8.4 \\
         \midrule
         +6V\_PRE & LT3045 U7 (собствен ток)\textsuperscript{**} & 1 & - & 8.6 & 6 & - & 51.6 \\
         +6V\_PRE & LT3045 U8 (собствен ток)\textsuperscript{**} & 1 & - & 3.7 & 6 & - & 22.2 \\
@@ -218,7 +218,42 @@ VCO-то трябва да може да покрие честотния диа�
         \textsuperscript{**}Стойностите са интерполирани от типичните данни за тока на извода GND \cite[с.~3]{zotero-item-111} и включват 0.1\,mA ток на извода SET.
     \end{flushleft}
 \end{table}
- 
+
+\begin{table}[htbp]
+    \centering
+    \caption{Натоварване върху захранващите шини}
+    \label{tab:rx-power-summary}
+    \small
+    \setlength{\tabcolsep}{3pt}
+    \begin{tabular}{L{0.12\textwidth} R{0.13\textwidth} R{0.13\textwidth} R{0.20\textwidth} R{0.14\textwidth} R{0.18\textwidth}}
+        \toprule
+        \textbf{Шина} & \textbf{Напрежение, V} & \textbf{Товар, mA} & \textbf{Собствен ток на стабилизатора, mA} & \textbf{Общ ток, mA} & \textbf{Запас спрямо максималния ток на стабилизатора, \%} \\
+        \midrule
+        +5V\_MIX & 5 & 256.5 & 8.6 & 265.1 & 47.0 \\
+        +5V\_LNA & 5 & 54 & 3.7 & 57.7 & 88.5 \\
+        +3V3 & 3.3 & 2.6 & 2.6 & 5.2 & 99.0 \\
+        \midrule
+        +6V\_PRE & 6 & 313.1 & 14.9 & 328.0 & 83.6 \\
+        \midrule
+        Вход\textsuperscript{*} & 12 & - & - & 182.2 & - \\
+        \bottomrule
+    \end{tabular}
+
+    \begin{flushleft}
+        \footnotesize
+        Стойностите са при типична консумация. Запасът е спрямо 500\,mA за LT3045 \cite{zotero-item-111} и 2\,A за TPSM53602 \cite{zotero-item-122}.
+        \textsuperscript{*}Изчислено при КПД 90\,\%, приблизително отчетено от графиките за 5\,V и 7\,V \cite[с.~8, фиг.~6-6]{zotero-item-122}. Входната мощност е около 2.19\,W.
+    \end{flushleft}
+\end{table}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\textwidth]{images/rx-power-tree.png}
+    \caption{Дърво на захранването на платката на приемника.}
+    \label{fig:rx-power-tree}
+\end{figure}
+
+\FloatBarrier
 \subsection{Печатна платка}
  
 % TODO: stackup and board thickness, 50\,$\Omega$ line widths, grounding and via stitching, RF and digital separation, decoupling placement, thermal vias, connectors.
