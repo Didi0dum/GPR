@@ -22,6 +22,8 @@
 \usepackage[margin=2.5cm]{geometry} 
 \newcounter{req}
 \newcommand{\req}[1]{\leavevmode\refstepcounter{req}\label{#1}\thereq}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
 \graphicspath{{images/}}
 \begin{document}
 \begin{titlepage}
