@@ -123,6 +123,8 @@ VCO-то трябва да може да покрие честотния диа�
  
 \subsection{Консумация и структура на захранването}
 
+\subsection{Консумация и структура на захранването}
+
 \begin{table}[htbp]
     \centering
     \caption{Консумация на компонентите на платката на модулатора}
@@ -139,24 +141,24 @@ VCO-то трябва да може да покрие честотния диа�
         \midrule
         +5V\_VP & ADF4158 зарядна помпа \cite[с.~4]{zotero-item-102}\textsuperscript{*} & 1 & 5 & 5 & 5 & 25 & 25 \\
         \midrule
-        +3V3\_TCXO & FT3MN \cite[с.~1]{zotero-item-107}\textsuperscript{a} & 1 & 2 & - & 3.3 & 6.5 & - \\
+        +3V3\_TCXO & FT3MN \cite[с.~1]{zotero-item-107}\textsuperscript{a} & 1 & 2 & - & 3.3 & 6.6 & - \\
         \midrule
-        +3V3\_\allowbreak PLL\_A, \_D & ADF4158 захранвания \cite[с.~4]{zotero-item-102}\textsuperscript{**} & 1 & 32 & 23 & 3.3 & 103.7 & 74.5 \\
-        +3V3\_PLL\_D & DAT-15R5A-SP+ \cite{zotero-item-106}\textsuperscript{a} & 1 & 0.2 & - & 3.3 & 0.6 & - \\
+        +3V3\_\allowbreak PLL\_A, \_D & ADF4158 захранвания \cite[с.~4]{zotero-item-102}\textsuperscript{**} & 1 & 32 & 23 & 3.3 & 105.6 & 75.9 \\
+        +3V3\_PLL\_D & DAT-15R5A-SP+ \cite{zotero-item-106}\textsuperscript{a} & 1 & 0.2 & - & 3.3 & 0.7 & - \\
         \midrule
         +12V\_VCO & CVCO55CW-0500-1000 \cite[с.~1]{zotero-item-128} & 1 & 20 & 14 & 12 & 240 & 168 \\
         \midrule
         +18V\_OPA & OPA192 \cite[с.~9]{zotero-item-117}\textsuperscript{b} & 1 & 7.6 & 7.4 & 18 & 136.8 & 133.2 \\
         \midrule
-        +6V\_PRE & LT3045 U7 (собствен ток)\textsuperscript{***} & 1 & 7.1 & 2.6 & 6 & 42.6 & 15.6 \\
+        +6V\_PRE & LT3045 U7 (собствен ток)\textsuperscript{***} & 1 & 5.7 & 2.6 & 6 & 34.2 & 15.6 \\
         +6V\_PRE & LT3045 U8 (собствен ток)\textsuperscript{***} & 1 & 9.2 & 4.2 & 6 & 55.2 & 25.2 \\
         +6V\_PRE & LT3045 U9 (собствен ток)\textsuperscript{***} & 1 & 10.1 & 4.3 & 6 & 60.6 & 25.8 \\
-        +6V\_PRE & LT3045 U10 (собствен ток)\textsuperscript{***} & 1 & 7.1 & 2.9 & 6 & 42.6 & 17.4 \\
-        +6V\_PRE & LT3045 U11 (собствен ток)\textsuperscript{***} & 1 & 7.1 & 2.9 & 6 & 42.6 & 17.4 \\
-        +6V\_PRE & LT3045 U12 (собствен ток)\textsuperscript{***} & 1 & 7.1 & 2.5 & 6 & 42.6 & 15 \\
+        +6V\_PRE & LT3045 U10 (собствен ток)\textsuperscript{***} & 1 & 6.6 & 3.0 & 6 & 39.6 & 18 \\
+        +6V\_PRE & LT3045 U11 (собствен ток)\textsuperscript{***} & 1 & 6.6 & 3.0 & 6 & 39.6 & 18 \\
+        +6V\_PRE & LT3045 U12 (собствен ток)\textsuperscript{***} & 1 & 5.6 & 2.5 & 6 & 33.6 & 15 \\
         \midrule
         +20V\_PRE & LT3065 U14 (собствен ток)\textsuperscript{****} & 1 & 1 & 0.34 & 20 & 20 & 6.8 \\
-        +20V\_PRE & LT3065 U15 (собствен ток)\textsuperscript{****} & 1 & 0.5 & 0.22 & 20 & 10 & 4.4 \\
+        +20V\_PRE & LT3065 U15 (собствен ток)\textsuperscript{****} & 1 & 0.46 & 0.22 & 20 & 9.2 & 4.4 \\
         \bottomrule
     \end{tabular}
  
@@ -164,7 +166,7 @@ VCO-то трябва да може да покрие честотния диа�
         \footnotesize
         \textsuperscript{*} Консумацията по извода VP не е дадена в документацията, затова е приет максималният изходен ток на зарядната помпа.\par
         \textsuperscript{**} Не са дадени отделни стойности за аналоговото и цифровото захранване, въпреки че платката има отделен LDO за всяко от тях.\par
-        \textsuperscript{***} Токът на извода GND \cite[с.~3]{zotero-item-111} плюс 0.1\,mA ток на извода SET. Типичните стойности са интерполирани. Максималните са интерполирани за U8 и U9, а за останалите е взета максималната стойност при 50\,mA.\par
+        \textsuperscript{***} Стойностите са интерполирани от типичните данни за тока на извода GND \cite[с.~3]{zotero-item-111} и са добавени 0.1\,mA ток заради SET извода. \par
         \textsuperscript{****} Интерполирани стойности на тока на извода GND \cite[с.~5]{zotero-item-112}.\par
         \textsuperscript{a} Дадена е само максимална стойност. Тя е използвана и при сумирането на типичните токове.\par
         \textsuperscript{b} Собственият ток на усилвателя плюс тока през обратната връзка при 18\,V изходно напрежение (18\,V / 2.8\,k$\Omega$ = 6.4\,mA).
@@ -177,33 +179,40 @@ VCO-то трябва да може да покрие честотния диа�
     \label{tab:mod-power-summary}
     \small
     \setlength{\tabcolsep}{3pt}
-    \begin{tabular}{L{0.16\textwidth} R{0.12\textwidth} R{0.11\textwidth} R{0.18\textwidth} R{0.11\textwidth} R{0.18\textwidth}}
+    \begin{tabular}{L{0.20\textwidth} R{0.17\textwidth} R{0.13\textwidth} R{0.22\textwidth} R{0.13\textwidth}}
         \toprule
-        \textbf{Шина} & \textbf{Напрежение, V} & \textbf{Товар, mA} & \textbf{Собствен ток на стабилизатора, mA} & \textbf{Общ ток, mA} & \textbf{Запас спрямо максималния ток на стабилизатора, \%} \\
+        \textbf{Шина} & \textbf{Напрежение, V} & \textbf{Товар, mA} & \textbf{Собствен ток на стабилизатора, mA} & \textbf{Общ ток, mA} \\
         \midrule
-        +5V\_\allowbreak ADL5611 & 5 & 94 & 4.3 & 98.3 & 80.3 \\
-        +5V\_BT09E & 5 & 85 & 4.2 & 89.2 & 82.2 \\
-        +5V\_VP & 5 & 5 & 2.6 & 7.6 & 98.5 \\
-        +3V3\_PLL\_A и \_D\textsuperscript{*} & 3.3 & 23.2 & 5.8 & 29.0 & 94.8 \\
-        +3V3\_TCXO & 3.3 & 2 & 2.5 & 4.5 & 99.1 \\
+        +5V\_ADL5611 & 5 & 94 & 4.3 & 98.3 \\
+        +5V\_BT09E & 5 & 85 & 4.2 & 89.2 \\
+        +5V\_VP & 5 & 5 & 2.6 & 7.6 \\
+        +3V3\_PLL\_A и \_D\textsuperscript{*} & 3.3 & 23.2 & 6.0 & 29.2 \\
+        +3V3\_TCXO & 3.3 & 2 & 2.5 & 4.5 \\
         \midrule
-        +6V\_PRE (общо) & 6 & 209.2 & 19.4 & 228.6 & 88.6 \\
+        +6V\_PRE (общо) & 6 & 209.2 & 19.6 & 228.8 \\
         \midrule
-        +12V\_VCO & 12 & 14 & 0.34 & 14.34 & 97.1 \\
-        +18V\_OPA & 18 & 7.4 & 0.22 & 7.62 & 98.5 \\
+        +12V\_VCO & 12 & 14 & 0.34 & 14.34 \\
+        +18V\_OPA & 18 & 7.4 & 0.22 & 7.62 \\
         \midrule
-        +20V\_PRE (общо) & 20 & 21.4 & 0.56 & 21.96 & - \\
+        +20V\_PRE (общо) & 20 & 21.4 & 0.56 & 21.96 \\
         \midrule
-        Вход 12\,V\textsuperscript{**} & 12 & - & - & 175.8 & - \\
+        Вход 12\,V\textsuperscript{**} & 12 & - & - & 172.9 \\
         \bottomrule
     \end{tabular}
  
     \begin{flushleft}
         \footnotesize
-        \textsuperscript{*} Общо за двата LDO. Запасът е изчислен за най-лошия случай, в който целият товар е върху единия.\par
-        \textsuperscript{**} При ефективност 90\,\% на понижаващия преобразувател \cite[с.~8, фиг.~6-6]{zotero-item-122} и приета ефективност 75\,\% на повишаващия. Входна мощност: 2.11\,W.
+        \textsuperscript{*} Общо за двата стабилизатора.\par
+        \textsuperscript{**} При ефективност 90\,\% на понижаващия преобразувател \cite[с.~8, фиг.~6-6]{zotero-item-122} и приета ефективност 80\,\% на повишаващия \cite[с.~30, фиг.~TA07c]{zotero-item-113}. Входна мощност: 2.07\,W.
     \end{flushleft}
 \end{table}
+
+\begin{figure}[htbp]
+    \centering
+    %\includegraphics[width=\textwidth]{images/mod-power-tree.png}
+    \caption{Дърво на захранването на платката на модулатора.}
+    \label{fig:mod-power-tree}
+\end{figure}
 
 \subsection{Печатна платка}
  
@@ -295,7 +304,7 @@ VCO-то трябва да може да покрие честотния диа�
     \begin{flushleft}
         \footnotesize
         \textsuperscript{*}Изчислен ток: $4 \times 1.5\,\mathrm{V} / 110\,\Omega$. Мощността включва и частта, разсейвана в смесителя. 
-        \textsuperscript{**}Стойностите са интерполирани от типичните данни за тока на извода GND \cite[с.~3]{zotero-item-111} и включват 0.1\,mA ток на извода SET.
+        \textsuperscript{**}Стойностите са интерполирани от типичните данни за тока на извода GND \cite[с.~3]{zotero-item-111} и са добавени 0.1\,mA ток заради SET извода.
     \end{flushleft}
 \end{table}
 
@@ -307,15 +316,15 @@ VCO-то трябва да може да покрие честотния диа�
     \setlength{\tabcolsep}{3pt}
     \begin{tabular}{L{0.12\textwidth} R{0.13\textwidth} R{0.13\textwidth} R{0.20\textwidth} R{0.14\textwidth} R{0.18\textwidth}}
         \toprule
-        \textbf{Шина} & \textbf{Напрежение, V} & \textbf{Товар, mA} & \textbf{Собствен ток на стабилизатора, mA} & \textbf{Общ ток, mA} & \textbf{Запас спрямо максималния ток на стабилизатора, \%} \\
+        \textbf{Шина} & \textbf{Напрежение, V} & \textbf{Товар, mA} & \textbf{Собствен ток на стабилизатора, mA} & \textbf{Общ ток, mA} \\
         \midrule
-        +5V\_MIX & 5 & 256.5 & 8.6 & 265.1 & 47.0 \\
-        +5V\_LNA & 5 & 54 & 3.7 & 57.7 & 88.5 \\
-        +3V3 & 3.3 & 2.6 & 2.6 & 5.2 & 99.0 \\
+        +5V\_MIX & 5 & 256.5 & 8.6 & 265.1 \\
+        +5V\_LNA & 5 & 54 & 3.7 & 57.7 \\
+        +3V3 & 3.3 & 2.6 & 2.6 & 5.2 \\
         \midrule
-        +6V\_PRE & 6 & 313.1 & 14.9 & 328.0 & 83.6 \\
+        +6V\_PRE & 6 & 313.1 & 14.9 & 328.0 \\
         \midrule
-        Вход\textsuperscript{*} & 12 & - & - & 182.2 & - \\
+        Вход\textsuperscript{*} & 12 & - & - & 182.2 \\
         \bottomrule
     \end{tabular}
 
